@@ -15,16 +15,19 @@
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
+  <depend>cuda-toolkit</depend>
   <depend>libglew-dev</depend>
-  <depend>libtorch_vendor</depend>
+  <depend>libtorch_cuda_vendor</depend>
   <depend>libx11-dev</depend>
-  <depend>nvidia-cuda-dev</depend>
   <depend>opengl</depend>
   <depend>rclcpp</depend>
   <depend>rclcpp_components</depend>
   <depend>sdl2</depend>
   <depend>torch_conversions</depend>
   <depend>tensor_msgs</depend>
+
+  <exec_depend>torch_conversions_cpu</exec_depend>
+  <exec_depend>torch_conversions_cuda</exec_depend>
 
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
