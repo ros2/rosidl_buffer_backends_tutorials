@@ -22,7 +22,7 @@ The demo exercises the full bridge pub/sub pipeline:
 ### Dependencies
 
 - CUDA Toolkit (>= 11.8)
-- LibTorch (provided automatically by `libtorch_vendor` at build time)
+- LibTorch with CUDA (provided automatically by `libtorch_cuda_vendor`)
 - SDL2, GLEW, OpenGL, X11
 
 ### Build

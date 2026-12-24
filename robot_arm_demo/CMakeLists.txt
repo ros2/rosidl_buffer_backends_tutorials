@@ -11,6 +11,8 @@ endif()
 
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
+# Before torch_conversions, which otherwise selects the CPU build of LibTorch.
+find_package(libtorch_cuda_vendor REQUIRED)
 find_package(torch_conversions REQUIRED)
 find_package(tensor_msgs REQUIRED)
 find_package(Torch REQUIRED)
